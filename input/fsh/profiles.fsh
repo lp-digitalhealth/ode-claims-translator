@@ -6,7 +6,7 @@
 Invariant: ode-linkage-1
 Description: "When the billing rail is dental-for-medical, the inextricable linkage SHALL be present. Applies to the sender of a referral or claim; a receiver may ignore both extensions."
 Severity: #error
-Expression: "extension.where(url = 'https://oralhealthalliance.net/fhir/StructureDefinition/ode-billing-rail').value.coding.where(system = 'http://ohia-codes.org/CodeSystem/ode-billing-rail' and code = 'dental-for-medical').exists() implies extension.where(url = 'https://oralhealthalliance.net/fhir/StructureDefinition/ode-inextricable-linkage').exists()"
+Expression: "extension.where(url = 'http://hl7.org/fhir/us/ode/StructureDefinition/ode-billing-rail').value.coding.where(system = 'http://hl7.org/fhir/us/ode/CodeSystem/ode-billing-rail' and code = 'dental-for-medical').exists() implies extension.where(url = 'http://hl7.org/fhir/us/ode/StructureDefinition/ode-inextricable-linkage').exists()"
 
 Invariant: ode-claim-1
 Description: "Every ODE claim SHALL declare the profile it conforms to in meta.profile."

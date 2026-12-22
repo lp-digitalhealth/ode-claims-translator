@@ -25,7 +25,7 @@ Billing rail and inextricable linkage are defined once, in the referral guide ([
 
 Needs Node.js 20+, SUSHI, Java 17+ and the [HL7 validator](https://github.com/hapifhir/org.hl7.fhir.core/releases/latest) jar.
 
-1. Build `ode-ig` with the IG Publisher (see its README). This puts its package in the local FHIR cache as `ohia.ode#dev`.
+1. Build `ode-ig` with the IG Publisher (see its README). This puts its package in the local FHIR cache as `hl7.fhir.us.ode#dev`.
 2. Run:
 
 ```bash
