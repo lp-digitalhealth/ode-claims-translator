@@ -1,0 +1,13 @@
+# Claim input profiles of the OHIA claims translator. FSHOnly: these are a translator's input
+# definitions, not a published guide, so no site is generated.
+canonical: https://oralhealthalliance.net/fhir
+version: 0.1.0
+status: draft
+fhirVersion: 4.0.1
+FSHOnly: true
+
+dependencies:
+  hl7.fhir.us.core: 6.1.0
+  # The referral guide (repository ode-ig): billing rail, inextricable linkage, referral profiles.
+  # Not published; build it first and install it in the local package cache (see README.md).
+  ohia.ode: dev
