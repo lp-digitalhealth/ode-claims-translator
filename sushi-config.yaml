@@ -10,4 +10,4 @@ dependencies:
   hl7.fhir.us.core: 6.1.0
   # The referral guide (repository ode-ig): billing rail, inextricable linkage, referral profiles.
   # Not published; build it first and install it in the local package cache (see README.md).
-  ohia.ode: dev
+  hl7.fhir.us.ode: dev
